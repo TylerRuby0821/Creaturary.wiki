@@ -6,6 +6,7 @@ The database schema for Creaturary is fairly straight forward.
 |id	        | integer   |not null, primary key
 |username       | string    |not null, unique
 |email	        | string    |not null, indexed, unique
+|profilePic     | aws?      |allow null, replace with default image
 |hashedPassword | string    |not null
 |createdAt	| datetime  |not null
 |updatedAt	| datetime  |not null
