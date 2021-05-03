@@ -40,7 +40,7 @@ The database schema for Creaturary is fairly straight forward.
   * (Creatures can only have one tag, but a tag can have many creatures)
 
 
-# BONUS: userFavorites
+# User - Favorites
 | column name   | data type | details
 |---------------|-----------|----------|
 |id	        | integer   |not null, primary key
@@ -49,6 +49,7 @@ The database schema for Creaturary is fairly straight forward.
 |createdAt	| datetime  |not null
 |updatedAt	| datetime  |not null
 
+* Joins table between user/creature, marking it as a favorite of that user.
 
 # BONUS: Likes
 | column name   | data type | details
