@@ -19,3 +19,6 @@ These are the features required for Creaturary to be a MVP.
 
 # 5. BONUS: Likes
 * Creatures keep a running tally of likes, allowing for organization/stats
+
+# 6. Bonus: Users Profile
+* Allow users to update/edit their profile information/picture. 
