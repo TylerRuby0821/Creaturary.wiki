@@ -26,7 +26,6 @@
 | /login                   |    Route to the login page                |
 | /sign-up                 |    Route to the signup page              |
 | /creatures               |    Route for main page when a user has logged in |
-| /creatures               |    Route for main page when a user has logged in |
 | /creatures/:creatureId   |   Route for page specific to a certain creature  |
 | /creatures/lore   |   Route for list of all creatures tagged as lore |
 | /creatures/custom   |   Route for list of all creatures tagged as custom  |
