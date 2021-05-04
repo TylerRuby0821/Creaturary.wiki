@@ -1,0 +1,28 @@
+This is the general wireframe design built for Creaturary! 
+
+# Landing/Splash
+
+
+
+# Login
+
+
+# Signup
+
+
+# Main (/api Route)
+
+
+# Lore based (/api/creatures/lore Route)   
+
+
+# A-Z Based (/api/creatures/a-z Route)
+
+
+# Custom Based (/api/creatures/custom Route)
+
+
+# Creatures Pages (/api/creatures/<creatureId> Route)
+
+
+
