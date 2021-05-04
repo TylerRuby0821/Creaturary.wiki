@@ -1,5 +1,7 @@
 The database schema for Creaturary is fairly straight forward.
 
+![Schema](https://github.com/TylerRuby0821/Creaturary/blob/main/referenceimages/creaturary_database_schema.png)
+
 # Users
 | column name   | data type | details
 |---------------|-----------|----------|
