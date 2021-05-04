@@ -7,16 +7,7 @@ This is the general wireframe design built for Creaturary!
 # Signup & Main (/api Route)
 ![Signup/Main](https://github.com/TylerRuby0821/Creaturary/blob/main/referenceimages/wireframe2.PNG)
 
-# Lore based (/api/creatures/lore Route)   
-
-
-# A-Z Based (/api/creatures/a-z Route)
-
-
-# Custom Based (/api/creatures/custom Route)
-
-
-# Creatures Pages (/api/creatures/<creatureId> Route)
-
+# Creature Based Routes (/api/creatures/<lore>/<custom>/<a-z>/<creatureId> Routes)   
+![Creature Based Routes/Frames](https://github.com/TylerRuby0821/Creaturary/blob/main/referenceimages/wireframe3.PNG)
 
 
