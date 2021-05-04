@@ -4,11 +4,8 @@ This is the general wireframe design built for Creaturary!
 ![Splash/Login](https://github.com/TylerRuby0821/Creaturary/blob/main/referenceimages/wireframe1.PNG)
 
 
-# Signup
-
-
-# Main (/api Route)
-
+# Signup & Main (/api Route)
+![Signup/Main](https://github.com/TylerRuby0821/Creaturary/blob/main/referenceimages/wireframe2.PNG)
 
 # Lore based (/api/creatures/lore Route)   
 
