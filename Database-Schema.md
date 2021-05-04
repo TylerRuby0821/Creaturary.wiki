@@ -6,7 +6,6 @@ The database schema for Creaturary is fairly straight forward.
 |id	        | integer   |not null, primary key
 |username       | string    |not null, unique
 |email	        | string    |not null, indexed, unique
-|profilePic     | aws?      |allow null, replace with default image
 |hashedPassword | string    |not null
 |createdAt	| datetime  |not null
 |updatedAt	| datetime  |not null
@@ -21,7 +20,6 @@ The database schema for Creaturary is fairly straight forward.
 |name           | string    |not null, unique
 |description	| text      |not null
 |tagId          |integer    |not null
-|pictures       | AWS?      |input or default image 
 |createdAt	| datetime  |not null
 |updatedAt	| datetime  |not null
 
@@ -50,10 +48,3 @@ The database schema for Creaturary is fairly straight forward.
 |updatedAt	| datetime  |not null
 
 * Joins table between user/creature, marking it as a favorite of that user.
-
-# BONUS: Likes
-| column name   | data type | details
-|---------------|-----------|----------|
-|id	        | integer   |not null, primary key
-|createdAt	| datetime  |not null
-|updatedAt	| datetime  |not null
